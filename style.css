@@ -1,0 +1,52 @@
+/* Step 3: Set the body background color */
+body {
+    background-color: coral;
+    border: 5px solid black;
+    padding: 10px;
+}
+
+/* Steps 4 and 5: Style all headings with the class "head" */
+.head {
+    color: darkblue;
+}
+
+/* Step 6: Give the second heading a background color */
+#bglime {
+    background-color: lime;
+}
+
+/* Step 7: Make the word "head" in the second heading red */
+#bglime span {
+    color: red;
+}
+
+/* Step 8: Style paragraphs using only the p element selector */
+p {
+    color: white;
+}
+
+/* Step 9: Give the second paragraph green text */
+#para {
+    color: green;
+}
+
+/* Step 10: Make "paragraph" in the second paragraph black and larger */
+#para span {
+    color: black;
+    font-size: 24px;
+}
+
+/* Step 11: Style links without adding a class or id to the a tags */
+ul a {
+    color: blue;
+    font-weight: bold;
+}
+
+/* Style the second and third list items using structural selectors */
+ol li:nth-child(2) {
+    color: blue;
+}
+
+ol li:nth-child(3) {
+    color: red;
+}
